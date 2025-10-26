@@ -12,5 +12,5 @@ A simple and minimal BMI (Body Mass Index) calculator built with HTML, CSS, and 
 ## Live Preview
 Live version of the BMI Calculator here:
 
-[Live Preview](https://bmi-calc-v2-netlify.app)
+[Live Preview](https://bmi-calc-v2.netlify.app)
 
